@@ -1,0 +1,19 @@
+package SkVclDbGridDsgn;
+
+{$R *.res}
+{$DESCRIPTION 'Skia-rendered DBGrid VCL design-time'}
+{$DESIGNONLY}
+
+requires
+  rtl,
+  designide,
+  vcl,
+  vcldb,
+  Skia,
+  Skia.Vcl,
+  SkVclDbGrid; // runtime package
+
+contains
+  SkVclDbGrid.Reg in 'SkVclDbGrid.Reg.pas';
+
+end.
