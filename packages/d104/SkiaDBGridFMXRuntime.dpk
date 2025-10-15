@@ -1,0 +1,16 @@
+package SkiaDBGridFMXRuntime;
+
+requires
+  rtl,
+  fmx,
+  fmxobj,
+  fmxdb,
+  Skia,
+  "Skia.FMX";
+
+contains
+  SKDBGrid.Types in '..\..\src\core\SKDBGrid.Types.pas',
+  SKDBGrid.DataLink in '..\..\src\core\SKDBGrid.DataLink.pas',
+  SKDBGrid.FMX in '..\..\src\fmx\SKDBGrid.FMX.pas';
+
+end.

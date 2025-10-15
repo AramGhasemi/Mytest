@@ -1,0 +1,17 @@
+package SkDBGrid.Core;
+
+{$DESCRIPTION 'Core units for Skia DBGrid'}
+{$RUNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  Db,
+  Skia;
+
+contains
+  SkDBGrid.Columns in '..\src\core\SkDBGrid.Columns.pas',
+  SkDBGrid.Styles in '..\src\core\SkDBGrid.Styles.pas',
+  SkDBGrid.DataLink in '..\src\core\SkDBGrid.DataLink.pas';
+
+end.

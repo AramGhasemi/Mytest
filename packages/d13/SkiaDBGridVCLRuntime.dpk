@@ -1,0 +1,15 @@
+package SkiaDBGridVCLRuntime;
+
+requires
+  rtl,
+  vcl,
+  vcldb,
+  Skia,
+  "Skia.Vcl";
+
+contains
+  SKDBGrid.Types in '..\..\src\core\SKDBGrid.Types.pas',
+  SKDBGrid.DataLink in '..\..\src\core\SKDBGrid.DataLink.pas',
+  SKDBGrid.VCL in '..\..\src\vcl\SKDBGrid.VCL.pas';
+
+end.

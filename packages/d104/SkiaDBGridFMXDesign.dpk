@@ -1,0 +1,15 @@
+package SkiaDBGridFMXDesign;
+
+designonly;
+
+requires
+  rtl,
+  designide,
+  Skia,
+  "Skia.FMX",
+  SkiaDBGridFMXRuntime;
+
+contains
+  SKDBGrid.FMX.Reg in '..\..\src\fmx\SKDBGrid.FMX.Reg.pas';
+
+end.
