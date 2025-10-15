@@ -1,0 +1,19 @@
+package SkDBGrid.Vcl;
+
+{$DESCRIPTION 'VCL Skia DBGrid runtime'}
+{$RUNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  vcl,
+  vcldb,
+  Db,
+  Skia,
+  Skia.Vcl,
+  SkDBGrid.Core;
+
+contains
+  SkDBGrid.VCL in '..\src\vcl\SkDBGrid.VCL.pas';
+
+end.

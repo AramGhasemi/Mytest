@@ -1,0 +1,19 @@
+package SkDBGrid.Fmx;
+
+{$DESCRIPTION 'FMX Skia DBGrid runtime'}
+{$RUNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  fmx,
+  fmxdb,
+  Db,
+  Skia,
+  Skia.FMX,
+  SkDBGrid.Core;
+
+contains
+  SkDBGrid.FMX in '..\src\fmx\SkDBGrid.FMX.pas';
+
+end.

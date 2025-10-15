@@ -1,0 +1,15 @@
+package SkiaDBGridVCLDesign;
+
+designonly;
+
+requires
+  rtl,
+  designide,
+  Skia,
+  "Skia.Vcl",
+  SkiaDBGridVCLRuntime;
+
+contains
+  SKDBGrid.VCL.Reg in '..\..\src\vcl\SKDBGrid.VCL.Reg.pas';
+
+end.

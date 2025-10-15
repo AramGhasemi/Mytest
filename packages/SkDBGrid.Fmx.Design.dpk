@@ -1,0 +1,21 @@
+package SkDBGrid.Fmx.Design;
+
+{$DESCRIPTION 'FMX Skia DBGrid design-time'}
+{$DESIGNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  designide,
+  fmx,
+  fmxdb,
+  Db,
+  Skia,
+  Skia.FMX,
+  SkDBGrid.Core,
+  SkDBGrid.Fmx;
+
+contains
+  SkDBGrid.FMX.Reg in '..\src\fmx\SkDBGrid.FMX.Reg.pas';
+
+end.

@@ -1,0 +1,21 @@
+package SkDBGrid.Vcl.Design;
+
+{$DESCRIPTION 'VCL Skia DBGrid design-time'}
+{$DESIGNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  designide,
+  vcl,
+  vcldb,
+  Db,
+  Skia,
+  Skia.Vcl,
+  SkDBGrid.Core,
+  SkDBGrid.Vcl;
+
+contains
+  SkDBGrid.VCL.Reg in '..\src\vcl\SkDBGrid.VCL.Reg.pas';
+
+end.
