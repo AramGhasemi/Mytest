@@ -47,20 +47,14 @@ type
   public
     constructor Create(AOwner: TComponent); override;
     destructor Destroy; override;
+  public
+    property Style: TSkDBGridStyle read FStyle write SetStyle;
   published
     property DataSource: TDataSource read FDataSource write SetDataSource;
     property Columns: TSkDBGridColumns read FColumns write SetColumns;
-    property Style: TSkDBGridStyle read FStyle write SetStyle;
   end;
 
-procedure Register;
-
 implementation
-
-procedure Register;
-begin
-  RegisterComponents('Skia DB', [TSkDBGridFMX]);
-end;
 
 { TSkDBGridFMX }
 

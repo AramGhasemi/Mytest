@@ -44,17 +44,15 @@ type
     // VCL overrides
     procedure Resize; override;
     procedure MouseDown(Button: TMouseButton; Shift: TShiftState; X, Y: Integer); override;
-    procedure MouseWheel(Shift: TShiftState; WheelDelta: Integer; var Handled: Boolean); override;
+    function DoMouseWheel(Shift: TShiftState; WheelDelta: Integer; MousePos: TPoint): Boolean; override;
   public
     constructor Create(AOwner: TComponent); override;
     destructor Destroy; override;
   published
     property DataSource: TDataSource read FDataSource write SetDataSource;
     property Columns: TSkDBGridColumns read FColumns write SetColumns;
-    property Style: TSkDBGridStyle read FStyle write SetStyle;
+    property Style: TSkDBGridStyle read FStyle write SetStyle stored False;
   end;
-implementation
-
 implementation
 
 { TSkDBGridVCL }
@@ -75,7 +73,7 @@ begin
   FStyle := TSkDBGridStyle.CreateDefault;
   FDataLink := TSkDBGridDataLink.Create(Self);
 
-  OnPaint := PaintSurface;
+  OnDraw := PaintSurface;
 end;
 
 destructor TSkDBGridVCL.Destroy;
@@ -291,15 +289,15 @@ begin
   Invalidate;
 end;
 
-procedure TSkDBGridVCL.MouseWheel(Shift: TShiftState; WheelDelta: Integer; var Handled: Boolean);
+function TSkDBGridVCL.DoMouseWheel(Shift: TShiftState; WheelDelta: Integer; MousePos: TPoint): Boolean;
 begin
-  inherited;
+  Result := inherited DoMouseWheel(Shift, WheelDelta, MousePos);
   if WheelDelta < 0 then
     Inc(FTopRowIndex)
   else if WheelDelta > 0 then
     FTopRowIndex := Max(0, FTopRowIndex - 1);
-  Handled := True;
   Invalidate;
+  Result := True;
 end;
 
 procedure TSkDBGridVCL.SetColumns(const Value: TSkDBGridColumns);

@@ -1,0 +1,4 @@
+Open each .dpk; Delphi will create .dproj matching your IDE version (10.4 or 13). Keep packages grouped:
+- SkDBGrid.Core
+- SkDBGrid.Vcl + SkDBGrid.Vcl.Design
+- SkDBGrid.Fmx + SkDBGrid.Fmx.Design
