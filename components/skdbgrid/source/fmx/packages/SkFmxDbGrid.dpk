@@ -1,0 +1,23 @@
+package SkFmxDbGrid;
+
+{$R *.res}
+{$DESCRIPTION 'Skia-rendered DBGrid FMX runtime'}
+{$RUNONLY}
+
+requires
+  rtl,
+  fmx,
+  fmxdae,
+  db,
+  Skia,
+  Skia.FMX;
+
+contains
+  SkDbGrid.Types in '..\..\core\SkDbGrid.Types.pas',
+  SkDbGrid.Columns in '..\..\core\SkDbGrid.Columns.pas',
+  SkDbGrid.DataLink in '..\..\core\SkDbGrid.DataLink.pas',
+  SkDbGrid.Model in '..\..\core\SkDbGrid.Model.pas',
+  SkDbGrid.Renderer in '..\..\core\SkDbGrid.Renderer.pas',
+  SkFmxDbGrid in '..\SkFmxDbGrid.pas';
+
+end.

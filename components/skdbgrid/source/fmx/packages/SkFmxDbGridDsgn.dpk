@@ -1,0 +1,18 @@
+package SkFmxDbGridDsgn;
+
+{$R *.res}
+{$DESCRIPTION 'Skia-rendered DBGrid FMX design-time'}
+{$DESIGNONLY}
+
+requires
+  rtl,
+  designide,
+  fmx,
+  Skia,
+  Skia.FMX,
+  SkFmxDbGrid; // runtime package
+
+contains
+  SkFmxDbGrid.Reg in 'SkFmxDbGrid.Reg.pas';
+
+end.

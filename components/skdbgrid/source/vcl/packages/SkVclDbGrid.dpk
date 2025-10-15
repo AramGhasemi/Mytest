@@ -1,0 +1,22 @@
+package SkVclDbGrid;
+
+{$R *.res}
+{$DESCRIPTION 'Skia-rendered DBGrid VCL runtime'}
+{$RUNONLY}
+
+requires
+  rtl,
+  vcl,
+  vcldb,
+  Skia,
+  Skia.Vcl;
+
+contains
+  SkDbGrid.Types in '..\core\SkDbGrid.Types.pas',
+  SkDbGrid.Columns in '..\core\SkDbGrid.Columns.pas',
+  SkDbGrid.DataLink in '..\core\SkDbGrid.DataLink.pas',
+  SkDbGrid.Model in '..\core\SkDbGrid.Model.pas',
+  SkDbGrid.Renderer in '..\core\SkDbGrid.Renderer.pas',
+  SkVclDbGrid in '..\SkVclDbGrid.pas';
+
+end.
