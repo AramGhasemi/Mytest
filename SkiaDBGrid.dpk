@@ -1,0 +1,46 @@
+package SkiaDBGrid;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS ON}
+{$BOOLEVAL OFF}
+{$DEBUGINFO ON}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{$LOCALSYMBOLS ON}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO ON}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST ON}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $400000}
+{$IMPLICITBUILD ON}
+
+requires
+  rtl,
+  vcl,
+  fmx,
+  Skia;
+
+contains
+  SkiaDBGridVCL in 'VCL\SkiaDBGridVCL.pas',
+  SkiaDBGridFMX in 'FMX\SkiaDBGridFMX.pas',
+  SkiaDBGridCore in 'Core\SkiaDBGridCore.pas',
+  SkiaDBGridTypes in 'Core\SkiaDBGridTypes.pas',
+  SkiaDBGridRenderer in 'Core\SkiaDBGridRenderer.pas',
+  SkiaDBGridData in 'Core\SkiaDBGridData.pas',
+  SkiaDBGridColumns in 'Core\SkiaDBGridColumns.pas',
+  SkiaDBGridSelection in 'Core\SkiaDBGridSelection.pas',
+  SkiaDBGridEditing in 'Core\SkiaDBGridEditing.pas',
+  SkiaDBGridNavigation in 'Core\SkiaDBGridNavigation.pas',
+  SkiaDBGridStyles in 'Core\SkiaDBGridStyles.pas';
+
+end.
